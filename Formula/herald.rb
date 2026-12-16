@@ -1,9 +1,9 @@
 class Herald < Formula
   desc "Bounded, human-gated messaging between agent sessions running under herdr"
   homepage "https://github.com/budhash/herald"
-  url "https://github.com/budhash/herald/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "812e80d594baf045c24057e8664ef284fa7bbd3b7d415a79ee81347b1359f2ec"
-  version "1.0.0"
+  url "https://github.com/budhash/herald/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "24fd505418a926e22d4b45e6e203fc9e21c137f185b237eab81cc4a184f7a9d7"
+  version "1.1.0"
   license "Apache-2.0"
 
   depends_on "jq"
